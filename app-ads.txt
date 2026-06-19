@@ -163,3 +163,4 @@ admanmedia.com, 2242, RESELLER
 xandr.com, 13799, RESELLER
 appads.in, 106246, RESELLER
 smartadserver.com, 4610, RESELLER, 060d053dcf45cbf3
+facebook.com, 857309326999807, DIRECT, c3e20eee3f780d68
